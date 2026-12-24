@@ -23,14 +23,14 @@
     "grunt-contrib-watch": "1.1.0",
     "grunt-replace-regex": "1.0.3",
     "grunt-sass": "3.1.0",
-    "grunt-stylelint": "0.16.0",
+    "grunt-stylelint": "0.22.0",
     "grunt-terser": "2.0.0",
     "load-grunt-tasks": "5.1.0",
     "postcss": "8.5.23",
     "sass": "1.59.3",
-    "stylelint": "13.13.1",
-    "stylelint-order": "6.0.3",
-    "stylelint-scss": "4.5.0"
+    "stylelint": "18.3.0",
+    "stylelint-order": "9.0.0",
+    "stylelint-scss": "7.5.0"
   },
   "dependencies": {
     "autosize": "6.0.1",
