@@ -35,7 +35,7 @@
   "dependencies": {
     "autosize": "6.0.1",
     "jquery": "3.6.4",
-    "prismjs": "1.29.0",
+    "prismjs": "1.30.0",
     "textile-mark": "1.1.0"
   },
   "optionalDependencies": {
